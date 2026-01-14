@@ -58,7 +58,7 @@ CHART_WINDOW = 20  # Last N frames for console chart
 st.set_page_config("Crowd Risk Detection", layout="wide")
 st.title("Crowd Behavior Risk Detection System")
 st.markdown("""
-###  Beginner-Friendly Explanation
+###  User-Friendly System 
 This system studies **crowd-level motion patterns** to:
 - Detect panic
 - Identify unsafe collective movement
@@ -364,3 +364,4 @@ if st.button(" Start Detection") and cap:
     risk_chart_box.pyplot(fig)
 
     log_and_print("========== SYSTEM STOPPED ==========\n")
+
